@@ -14,11 +14,11 @@ const Support = () => {
   };
 
   const handleWhatsAppSupport = () => {
-    window.open("https://wa.me/2347043531108", "_blank");
+    window.open("https://wa.me/2348114728166", "_blank");
   };
 
   const handleEmailSupport = () => {
-    window.location.href = "mailto:redpaydomain@gmail.com";
+    window.location.href = "mailto:Redpayenterprisesltd@gmail.com";
   };
 
   const handleLiveChat = () => {

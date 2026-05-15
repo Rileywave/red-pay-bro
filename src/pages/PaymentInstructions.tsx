@@ -24,9 +24,9 @@ const PaymentInstructions = () => {
   const [timeLeft, setTimeLeft] = useState(SIX_MINUTES);
 
   const amount = "6,700";
-  const accountNumber = "0908027954";
+  const accountNumber = "0460689636";
   const bankName = "Paga";
-  const accountName = "NMESOMA VALENTINE JOHN";
+  const accountName = "MERCY ASINE";
 
   // generate reference once
   const [referenceId] = useState(() => `REF${Date.now()}`);

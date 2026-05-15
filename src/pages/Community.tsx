@@ -7,11 +7,11 @@ import { MessageCircle, Send } from "lucide-react";
 
 const Community = () => {
   const handleJoinWhatsApp = () => {
-    window.open("https://whatsapp.com/channel/0029VbBzAJd2phHUrvcnuv2Y", "_blank");
+    window.open("https://whatsapp.com/channel/0029VbCv0JrADTOJLY7iQL2f", "_blank");
   };
 
   const handleJoinTelegram = () => {
-    window.open("https://t.me/TeamRedPay", "_blank");
+    window.open("https://t.me/redingtonhood", "_blank");
   };
 
   return (
